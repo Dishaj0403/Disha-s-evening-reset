@@ -1,0 +1,104 @@
+{
+  "categories": [
+    {
+      "id": "low_energy",
+      "label": "Low Energy",
+      "shortLabel": "Low Energy",
+      "emoji": "🕯️",
+      "tagline": "Soft, cozy, and zero pressure.",
+      "accent": "#A8583B",
+      "softBg": "#FFF0E8",
+      "border": "#F6D4C2"
+    },
+    {
+      "id": "creative",
+      "label": "Creative",
+      "shortLabel": "Creative",
+      "emoji": "🎨",
+      "tagline": "Little sparks for your hands and heart.",
+      "accent": "#7C4DA3",
+      "softBg": "#F3E8FF",
+      "border": "#E3CEF9"
+    },
+    {
+      "id": "physical",
+      "label": "Physical Activities",
+      "shortLabel": "Physical",
+      "emoji": "🌷",
+      "tagline": "Shake out the day and move gently.",
+      "accent": "#337357",
+      "softBg": "#E8F7F0",
+      "border": "#C5E8D7"
+    },
+    {
+      "id": "uncategorized",
+      "label": "Why categorize everything?",
+      "shortLabel": "Wildcard",
+      "emoji": "✨",
+      "tagline": "Because some cozy moments resist labels.",
+      "accent": "#8F6A14",
+      "softBg": "#FFF8DE",
+      "border": "#F2E2A9"
+    }
+  ],
+  "ideas": [
+    { "id": "seed_reading", "title": "Reading", "category": "low_energy", "emoji": "📖", "duration": "cozy", "note": "Just one cozy chapter (or five, no judgment)." },
+    { "id": "seed_journalling", "title": "Journalling", "category": "low_energy", "emoji": "📓", "duration": "quick", "note": "Dump your brain, doodle a tiny star in the corner." },
+    { "id": "seed_skincare", "title": "Skincare", "category": "low_energy", "emoji": "🧴", "duration": "quick", "note": "Full glowing spa vibes in your mirror tonight." },
+    { "id": "seed_movie", "title": "Movie", "category": "low_energy", "emoji": "🎬", "duration": "cozy", "note": "Blanket burrito + comfort snacks mandatory." },
+    { "id": "seed_cartoons", "title": "Cartoons", "category": "low_energy", "emoji": "📺", "duration": "cozy", "note": "Nostalgia therapy — giggle like you're ten again." },
+    { "id": "seed_board_games", "title": "Board games", "category": "low_energy", "emoji": "🎲", "duration": "cozy", "note": "Friendly chaos and dramatic dice rolls." },
+    { "id": "seed_cards", "title": "Cards", "category": "low_energy", "emoji": "🃏", "duration": "quick", "note": "Shuffle, sip something warm, play a quick round." },
+    { "id": "seed_dress_up", "title": "Dress up", "category": "low_energy", "emoji": "👗", "duration": "quick", "note": "Try the cute outfit just for the joy of it." },
+
+    { "id": "seed_pipe_cleaner_craft", "title": "Pipe cleaner craft", "category": "creative", "emoji": "🎀", "duration": "cozy", "note": "Twist up a tiny flower, bow, or silly creature!" },
+    { "id": "seed_crochet", "title": "Crochet", "category": "creative", "emoji": "🧶", "duration": "cozy", "note": "One soft stitch at a time with background music." },
+    { "id": "seed_paint", "title": "Paint", "category": "creative", "emoji": "🖌️", "duration": "cozy", "note": "Messy pretty blobs count as masterpieces." },
+    { "id": "seed_draw", "title": "Draw", "category": "creative", "emoji": "✏️", "duration": "quick", "note": "Sketch whatever makes you smile right now." },
+    { "id": "seed_crayonssss", "title": "Crayonssss", "category": "creative", "emoji": "🖍️", "duration": "quick", "note": "Color outside the lines on purpose!" },
+    { "id": "seed_glitter_doodles", "title": "Glitter doodles", "category": "creative", "emoji": "💖", "duration": "quick", "note": "Sparkle pens + tiny hearts = instant serotonin." },
+    { "id": "seed_clay", "title": "Let's make something with clay", "category": "creative", "emoji": "🫧", "duration": "cozy", "note": "A tiny trinket dish, frog, or squishy charm!" },
+    { "id": "seed_quilling", "title": "Quilling", "category": "creative", "emoji": "🌸", "duration": "cozy", "note": "Roll pretty little paper swirls into blooms." },
+
+    { "id": "seed_walking", "title": "Walking", "category": "physical", "emoji": "🚶‍♀️", "duration": "cozy", "note": "Evening breeze + your favorite playlist." },
+    { "id": "seed_rope_jumping", "title": "Rope jumping", "category": "physical", "emoji": "🪢", "duration": "quick", "note": "A bouncy burst of energy to wake up your grin." },
+    { "id": "seed_dancing", "title": "Dancing", "category": "physical", "emoji": "💃", "duration": "quick", "note": "Three main-character songs in your room!" },
+    { "id": "seed_stretching", "title": "Stretching", "category": "physical", "emoji": "🧘‍♀️", "duration": "quick", "note": "Un-shrimp your shoulders and breathe deep." },
+    { "id": "seed_running", "title": "Running", "category": "physical", "emoji": "🏃‍♀️", "duration": "cozy", "note": "Chase the evening sky at your own comfy pace." },
+    { "id": "seed_cycling", "title": "Cycling", "category": "physical", "emoji": "🚲", "duration": "cozy", "note": "Wind in your hair, zero emails allowed." },
+
+    { "id": "seed_calling_a_friend", "title": "Calling a friend", "category": "uncategorized", "emoji": "📞", "duration": "quick", "note": "Catch up on tiny life updates and giggles." }
+  ],
+  "bonusRewards": [
+    {
+      "id": "reward_cafe_date",
+      "title": "At-home café date & pastries",
+      "category": "low_energy",
+      "emoji": "🥐",
+      "duration": "cozy",
+      "note": "Frothy iced coffee, favorite mug, tiny pastry plate!",
+      "minStreakDays": 3,
+      "cooldownDays": 5
+    },
+    {
+      "id": "reward_baking",
+      "title": "Baking",
+      "category": "creative",
+      "emoji": "🧁",
+      "duration": "cozy",
+      "note": "You earned warm cookies or brownies from scratch!",
+      "minStreakDays": 5,
+      "cooldownDays": 7
+    },
+    {
+      "id": "reward_picnic",
+      "title": "Golden-hour picnic & Polaroids",
+      "category": "uncategorized",
+      "emoji": "🧺",
+      "duration": "cozy",
+      "note": "Blanket, fairy lights, snacks & cute photos!",
+      "minStreakDays": 7,
+      "cooldownDays": 7
+    }
+  ]
+}
